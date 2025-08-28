@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aspek Yang Dinilai</title>
+  <link rel="stylesheet" href="AspekYangDiNilai.css" />
+  <style>
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #8ad3f5;
+      padding: 10px 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .logo {
+      height: 40px;
+    }
+    .judul-header {
+      font-size: 20px;
+      color: #333;
+      font-weight: bold;
+    }
+    .btn-kembali-atas {
+      background-color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay">
+    <div class="header">
+      <img src="Logo Solvia.png" alt="Logo" class="logo" />
+      <div class="judul-header">Aspek Yang Dinilai</div>
+      <button class="btn-kembali-atas" onclick="window.location.href='Dashboard.php'">Kembali</button>
+    </div>
+
+    <div class="table-container">
+      <h3>Kepatuhan terhadap Metodologi dan Standar Audit</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Kegiatan</th>
+            <th>Skor</th>
+            <th>Nilai</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Review Dokumentasi</td><td>100</td><td>40</td></tr>
+          <tr><td>2</td><td>Observasi Langsung</td><td>100</td><td>40</td></tr>
+          <tr><td></td><td>Average</td><td>100</td><td>40</td></tr>
+          <tr><td></td><td>Bobot</td><td>30%</td><td>12%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-container">
+      <h3>Monitoring Penyelesaian Audit (Ketepatan Waktu)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Kegiatan</th>
+            <th>Target</th>
+            <th>Realisasi</th>
+            <th>Skor</th>
+            <th>Nilai</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Opening meeting</td><td>1</td><td>1</td><td>100</td><td>100</td></tr>
+          <tr><td>2</td><td>Revieu IC</td><td>5</td><td>5</td><td>100</td><td>100</td></tr>
+          <tr><td>3</td><td>KKA</td><td>20</td><td>25</td><td>100</td><td>80</td></tr>
+          <tr><td>4</td><td>Reviu KKA</td><td>5</td><td>5</td><td>100</td><td>100</td></tr>
+          <tr><td>5</td><td>Draft LHAP</td><td>3</td><td>3</td><td>100</td><td>100</td></tr>
+          <tr><td>6</td><td>Klarifikasi Hasil Audit</td><td>3</td><td>5</td><td>100</td><td>60</td></tr>
+          <tr><td>7</td><td>LHAF</td><td>3</td><td>4</td><td>100</td><td>75</td></tr>
+          <tr><td></td><td>Average</td><td></td><td></td><td>100</td><td>87,86</td></tr>
+          <tr><td></td><td>Bobot</td><td></td><td></td><td>25%</td><td>22,0%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-container">
+      <h3>Kualitas Temuan dan Rekomendasi Audit</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Kriteria</th>
+            <th>Skor</th>
+            <th>Nilai</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Efektivitas dan Efisiensi</td><td>100</td><td>100</td></tr>
+          <tr><td>2</td><td>Pengendalian Internal</td><td>100</td><td>100</td></tr>
+          <tr><td>3</td><td>Kepatuhan terhadap regulasi</td><td>100</td><td>100</td></tr>
+          <tr><td>4</td><td>Breakthrough (terobosan dan inovasi)</td><td>100</td><td>0</td></tr>
+          <tr><td></td><td>Average</td><td>100</td><td>75</td></tr>
+          <tr><td></td><td>Bobot</td><td>25%</td><td>18,8%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-container">
+      <h3>Respons terhadap Umpan Balik Auditee</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Kegiatan</th>
+            <th>Skor</th>
+            <th>Nilai</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Hasil penilaian Auditee/stakeholder</td><td>100</td><td>75</td></tr>
+          <tr><td></td><td>Bobot</td><td>10%</td><td>7,5%</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-container">
+      <h3>Kolaborasi Tim dan Kontribusi terhadap Inisiatif Pengembangan Audit</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Kegiatan</th>
+            <th>Skor</th>
+            <th>Nilai</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Penilaian atasan langsung</td><td>100</td><td>90</td></tr>
+          <tr><td>2</td><td>Penilaian atasan tidak langsung</td><td>100</td><td>90</td></tr>
+          <tr><td></td><td>Average</td><td>100</td><td>90</td></tr>
+          <tr><td></td><td>Bobot</td><td>10%</td><td>9%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>

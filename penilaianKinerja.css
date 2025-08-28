@@ -1,0 +1,257 @@
+/* Reset dan dasar */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body dengan layout flex untuk sidebar + main */
+body {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url('internalaudit.jpg') no-repeat center center;
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+/* Logo sidebar */
+.sidebar img.logo {
+  width: 120px;
+  margin: 0 auto 30px;
+}
+
+/* Menu item */
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  text-decoration: none;
+  color: white;
+  transition: background 0.3s;
+  cursor: pointer;
+  user-select: none;
+}
+
+.menu-item i {
+  margin-right: 10px;
+}
+
+/* Hover dan aktif menu */
+.menu-item:hover {
+  background-color: #444;
+}
+
+.menu-item.active {
+  background-color: #dcd3d3;
+  color: black;
+  font-weight: bold;
+}
+
+/* Submenu */
+.submenu {
+  display: none;
+  flex-direction: column;
+  background-color: #3b4a5a;
+}
+
+.submenu a {
+  padding: 10px 40px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.submenu a:hover {
+  background-color: #000;
+}
+
+/* Main content container */
+.main-container {
+  flex: 1;
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdYRvRYqTtaV4EZXuYUciGZgIepU_4QjFL9g&s');
+  background-size: cover;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+/* Top bar dengan tombol dan search */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.left-buttons button,
+.search-container button {
+  padding: 6px 12px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.left-buttons button:hover,
+.search-container button:hover {
+  background-color: #333;
+}
+
+/* Wrapper tombol kiri */
+.left-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Container search */
+.search-container {
+  display: flex;
+  gap: 10px;
+}
+
+/* Input search */
+.search-container input {
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.search-container input:focus {
+  border-color: #279dec;
+}
+
+/* Judul utama */
+.title-container {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Box tabel */
+.table-box {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Tabel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #b8e9f1;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #d3fbe3;
+}
+
+tr:nth-child(odd) {
+  background-color: #fff;
+}
+
+/* Tombol edit dan hapus versi button (tidak dipakai jika pakai link) */
+.btn-edit,
+.btn-hapus {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  user-select: none;
+}
+
+.btn-edit {
+  background-color: #2ec66c;
+  color: white;
+}
+
+.btn-hapus {
+  background-color: red;
+  color: white;
+}
+
+/* Tombol tambah data */
+.add-button {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.add-button button {
+  padding: 10px 20px;
+  background-color: #2ec66c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-button button:hover {
+  background-color: #26a95a;
+}
+
+/* Responsif: sembunyikan sidebar di layar kecil */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+/* Tombol Edit & Hapus versi link (untuk tag <a>) */
+.btn-edit-link,
+.btn-hapus-link {
+  display: inline-block;
+  padding: 5px 10px;
+  margin: 2px;
+  border-radius: 4px;
+  text-decoration: none;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.3s;
+}
+
+.btn-edit-link {
+  background-color: #38c979;
+}
+
+.btn-edit-link:hover {
+  background-color: #2e8b5c;
+}
+
+.btn-hapus-link {
+  background-color: #e74c3c;
+}
+
+.btn-hapus-link:hover {
+  background-color: #b43428;
+}

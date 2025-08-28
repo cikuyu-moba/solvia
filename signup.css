@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    background: url('https://i.pinimg.com/736x/6f/12/bd/6f12bd3e987161047b6d78bf0bfb3081.jpg') no-repeat center center;
+    background-size: cover;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.container {
+    display: flex;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 20px;
+    overflow: hidden;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left {
+    flex: 1;
+    text-align: center;
+}
+
+.left img.logo-solvia {
+    width: 300px;
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+
+.right {
+    flex: 1;
+    background-color: rgba(121, 194, 255, 0.5);
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+}
+
+.right h2 {
+    color: white;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input,
+.input-group select {
+    width: 80%;
+    padding: 12px;
+    border: none;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-group input::placeholder {
+    color: #000000;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    outline: 2px solid #279dec;
+}
+
+.signup-btn {
+    margin-top: 20px;
+    background-color: #279dec;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 12px 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.signup-btn:hover {
+    background-color: #187bc5;
+}
+
+.login-link {
+    margin-top: 15px;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+}
+
+.login-link a {
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+}
+
+.logo-left, .logo-right {
+    position: absolute;
+    top: 40px;
+    width: 100px;
+}
+
+.logo-left {
+    left: 50px;
+}
+
+.logo-right {
+    right: 50px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .right, .left {
+        width: 100%;
+    }
+
+    .logo-left, .logo-right {
+        width: 60px;
+        top: 20px;
+    }
+}

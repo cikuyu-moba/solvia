@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Form Reminder Baru - Solvia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="Form Reminder.css" />
+</head>
+<body>
+
+  <header>
+    <img src="logo solvia.png" alt="Logo Solvia" class="logo" />
+    FORM REMINDER BARU 
+  </header>
+
+  <div class="container">
+    <h2>Form Reminder Baru</h2>
+    <form>
+      <div class="row-2col">
+        <div>
+          <label>No. LHA</label>
+          <input type="text" name="lha_number" />
+        </div>
+        <div>
+          <label>No. Rekomendasi</label>
+          <input type="text" name="no_rekomendasi" />
+        </div>
+      </div>
+
+      <label>Observasi</label>
+      <textarea name="observasi"></textarea>
+
+      <label>Sebab</label>
+      <textarea name="sebab"></textarea>
+
+      <label>Akibat</label>
+      <textarea name="akibat"></textarea>
+
+      <label>Keterangan</label>
+      <textarea name="keterangan"></textarea>
+
+      <label>Rekomendasi</label>
+      <textarea name="rekomendasi"></textarea>
+
+      <label>Tanggapan</label>
+      <textarea name="tanggapan"></textarea>
+
+      <label>Tindak Lanjut</label>
+      <textarea name="tindak_lanjut"></textarea>
+
+      <div class="row-2col">
+        <div>
+          <label>Target</label>
+          <input type="date" name="target_date" />
+        </div>
+        <div>
+          <label>Status</label>
+          <select name="status">
+            <optgroup label="INPROGRESS">
+              <option>BELUM SELESAI CONTROLLABLE</option>
+              <option>BELUM SELESAI UNCONTROLLABLE</option>
+              <option>TINDAKLANJUT BELUM SESUAI REKOMENDASI</option>
+            </optgroup>
+            <option>OPEN</option>
+            <option>REVOKE</option>
+            <option>CLOSED</option>
+            <option>REKOMENDASI BELUM JATUH TEMPO</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row-2col">
+        <div>
+          <label>PIC SAP</label>
+          <input type="text" name="pic_sap" />
+        </div>
+        <div>
+          <label>Nama PIC</label>
+          <input type="text" name="pic_nama" />
+        </div>
+      </div>
+
+      <label>Email PIC</label>
+      <input type="email" name="pic_email" />
+
+      <label>Keterangan Tambahan</label>
+      <textarea name="tambahan_keterangan"></textarea>
+
+      <label>Frekuensi Reminder</label>
+      <select name="reminder_frequency">
+        <option value="none">Tidak dijadwalkan</option>
+        <option value="daily">Setiap Hari</option>
+        <option value="weekly">Setiap Minggu</option>
+        <option value="monthly">Setiap Bulan</option>
+      </select>
+
+      <label>Tanggal Mulai Kirim Reminder</label>
+      <input type="date" name="start_date" />
+
+      <div class="button-group">
+        <button type="submit" class="btn">Simpan</button>
+        <button type="reset" class="btn btn-reset">Batal</button>
+        <button type="button" class="btn btn-back" onclick="window.history.back()">Kembali</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

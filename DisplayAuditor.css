@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, rgba(30, 30, 31, 0.85), rgba(108, 111, 114, 0.85)),
+    url('https://jurnalpost.com/wp-content/uploads/2023/11/Kantor-Semen-Tonasa.webp') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.overlay {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #8ad3f5;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 90px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-container input {
+  padding: 8px 12px;
+  border: 1px solid #000000;
+  border-radius: 20px;
+  outline: none;
+}
+
+.btn-search {
+  background-color: #ffffff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn-search:hover {
+  background-color: #007fa8;
+}
+
+.btn-kembali {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-kembali:hover {
+  background-color: #08ffff;
+}
+
+.judul-tabel {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #e0f7f7;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #000;
+}
+
+thead {
+  background-color: #8ad3f5;
+  color: #000;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #a8f5f8;
+}
+
+@media screen and (max-width: 600px) {
+  .header,
+  .header-right,
+  .search-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header {
+    padding: 10px;
+  }
+
+  .search-container input {
+    width: 100%;
+  }
+}

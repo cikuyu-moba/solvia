@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, rgba(30, 30, 31, 0.85), rgba(108, 111, 114, 0.85)),
+    url('https://jurnalpost.com/wp-content/uploads/2023/11/Kantor-Semen-Tonasa.webp') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.overlay {
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #8ad3f5;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  color: rgb(0, 0, 0);
+}
+
+.logo {
+  width: 90px;
+  height: auto;
+}
+
+.judul-header {
+  flex: 1;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+h3 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.table-container {
+  margin-bottom: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #e0f7f7;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #000000;
+}
+
+thead {
+  background-color: #66d3fa;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #d8f8f1;
+}
+
+.btn-kembali {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.btn-kembali:hover {
+  background-color: #222;
+}
+
+@media screen and (max-width: 768px) {
+  .judul-header {
+    font-size: 18px;
+  }
+
+  .logo {
+    width: 60px;
+  }
+}
